@@ -1017,8 +1017,8 @@ void InitializePlayer(Player *p)
 #if (GAME == GAME_SA1)
     p->maxSpeed = Q(4.5);
 #elif (GAME == GAME_SA2)
-    p->maxSpeed = Q(9.0);
-    p->topSpeed = Q(6.0);
+    p->maxSpeed = Q(10.0);
+    p->topSpeed = Q(7.0);
 #endif
 
 #if (GAME == GAME_SA1)
@@ -9919,8 +9919,8 @@ void Player_ApplyBoostPhysics(Player *p)
         p->topSpeed = Q(6.0);
         p->maxSpeed = Q(15.0);
     } else {
-        p->topSpeed = Q(6.0);
-        p->maxSpeed = Q(9.0);
+        p->topSpeed = Q(7.0);
+        p->maxSpeed = Q(10.0);
     }
 
     p->acceleration = playerBoostPhysicsTable[boostThreshold][0];

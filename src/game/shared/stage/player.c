@@ -4230,13 +4230,13 @@ void sub_80236C8(Player *p)
     airX2 = (airX >> 5);
 
     if (airX2 < 0) {
-        airX = (airX - airX2);
+        airX = 0;
         if (airX > 0) {
             airX = 0;
         }
         p->qSpeedAirX = airX;
     } else if (airX2 > 0) {
-        airX = (airX - airX2);
+        airX = 0;
 
         if (airX < 0) {
             airX = 0;

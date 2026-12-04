@@ -1017,15 +1017,15 @@ void InitializePlayer(Player *p)
 #if (GAME == GAME_SA1)
     p->maxSpeed = Q(4.5);
 #elif (GAME == GAME_SA2)
-    p->maxSpeed = Q(10.0);
-    p->topSpeed = Q(7.0);
+    p->maxSpeed = Q(11.0);
+    p->topSpeed = Q(8.0);
 #endif
 
 #if (GAME == GAME_SA1)
     p->acceleration = Q(8. / 256.);
     p->deceleration = Q(96. / 256.);
 #elif (GAME == GAME_SA2)
-    p->acceleration = Q(8. / 256.);
+    p->acceleration = Q(10. / 256.);
     p->deceleration = Q(64. / 256.);
 #endif
     p->charState = CHARSTATE_IDLE;
@@ -9919,8 +9919,8 @@ void Player_ApplyBoostPhysics(Player *p)
         p->topSpeed = Q(6.0);
         p->maxSpeed = Q(15.0);
     } else {
-        p->topSpeed = Q(7.0);
-        p->maxSpeed = Q(10.0);
+        p->topSpeed = Q(8.0);
+        p->maxSpeed = Q(11.0);
     }
 
     p->acceleration = playerBoostPhysicsTable[boostThreshold][0];

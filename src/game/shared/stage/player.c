@@ -10220,7 +10220,7 @@ void Player_InitAttack(Player *p)
                 Player_Knuckles_InitSpiralAttack(p);
             }
         } break;
-
+    }
         case CHARACTER_AMY: {
             if (!p->isBoosting) {
                 Player_Amy_InitHammerAttack(p);

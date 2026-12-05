@@ -311,7 +311,7 @@ void Player_SonicAmy_StopNSlam(Player *p)
         s32 bounceSpeed;
         s32 rot;
         s32 sinValue;
-        s32 bounceImpactAccel = -Q(6.0);
+        s32 bounceImpactAccel = Q(6.0);
 
 #ifndef NON_MATCHING
         u8 *rotPtr = &p->rotation;

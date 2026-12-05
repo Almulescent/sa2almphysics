@@ -576,11 +576,11 @@ static const u16 sTrickPoints[NUM_TRICK_DIRS]
 #ifndef COLLECT_RINGS_ROM
 static const s16 sTrickAccel[NUM_TRICK_DIRS][NUM_CHARACTERS][2] = {
     [TRICK_DIR_UP] = {
-        [CHARACTER_SONIC] = {Q_8_8(0.00), Q_8_8(-6.00)},
-        [CHARACTER_CREAM] = {Q_8_8(0.00), Q_8_8(-6.00)},
-        [CHARACTER_TAILS] = {Q_8_8(0.00), Q_8_8(-6.00)},
-        [CHARACTER_KNUCKLES] = {Q_8_8(0.00), Q_8_8(-6.00)},
-        [CHARACTER_AMY] = {Q_8_8(0.00), Q_8_8(-6.00)},
+        [CHARACTER_SONIC] = {Q_8_8(0.00), Q_8_8(-7.00)},
+        [CHARACTER_CREAM] = {Q_8_8(0.00), Q_8_8(-7.00)},
+        [CHARACTER_TAILS] = {Q_8_8(0.00), Q_8_8(-7.00)},
+        [CHARACTER_KNUCKLES] = {Q_8_8(0.00), Q_8_8(-7.00)},
+        [CHARACTER_AMY] = {Q_8_8(0.00), Q_8_8(-7.00)},
     },
     [TRICK_DIR_DOWN] = {
         [CHARACTER_SONIC] = {Q_8_8(0.00), Q_8_8(1.00)},
@@ -590,11 +590,11 @@ static const s16 sTrickAccel[NUM_TRICK_DIRS][NUM_CHARACTERS][2] = {
         [CHARACTER_AMY] = {Q_8_8(0.00), Q_8_8(1.00)},
     },
     [TRICK_DIR_FORWARD] = {
-        [CHARACTER_SONIC] = {Q_8_8(6.00), Q_8_8(0.00)},
-        [CHARACTER_CREAM] = {Q_8_8(4.00), Q_8_8(-2.50)},
-        [CHARACTER_TAILS] = {Q_8_8(4.00), Q_8_8(-2.50)},
-        [CHARACTER_KNUCKLES] = {Q_8_8(6.00), Q_8_8(0.00)},
-        [CHARACTER_AMY] = {Q_8_8(6.00), Q_8_8(0.00)},
+        [CHARACTER_SONIC] = {Q_8_8(8.00), Q_8_8(0.00)},
+        [CHARACTER_CREAM] = {Q_8_8(6.00), Q_8_8(-2.50)},
+        [CHARACTER_TAILS] = {Q_8_8(6.00), Q_8_8(-2.50)},
+        [CHARACTER_KNUCKLES] = {Q_8_8(8.00), Q_8_8(0.00)},
+        [CHARACTER_AMY] = {Q_8_8(8.00), Q_8_8(0.00)},
     },
     [TRICK_DIR_BACKWARD] = {
         [CHARACTER_SONIC] = {Q_8_8(-5.00), Q_8_8(-3.50)},

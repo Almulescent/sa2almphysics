@@ -8431,7 +8431,6 @@ void Player_WindupDefaultTrick(Player *p)
         u16 character = p->character;
         p->variant++;
 
-        p->qSpeedAirX = sTrickAccel[dir][character][p->qSpeedAirX];
         p->qSpeedAirY = sTrickAccel[dir][character][1];
 
         if (p->moveState & MOVESTATE_FACING_LEFT)

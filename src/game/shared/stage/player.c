@@ -1018,14 +1018,14 @@ void InitializePlayer(Player *p)
     p->maxSpeed = Q(4.5);
 #elif (GAME == GAME_SA2)
     p->maxSpeed = Q(11.0);
-    p->topSpeed = Q(8.0);
+    p->topSpeed = Q(7.0);
 #endif
 
 #if (GAME == GAME_SA1)
     p->acceleration = Q(8. / 256.);
     p->deceleration = Q(96. / 256.);
 #elif (GAME == GAME_SA2)
-    p->acceleration = Q(10. / 256.);
+    p->acceleration = Q(12. / 256.);
     p->deceleration = Q(64. / 256.);
 #endif
     p->charState = CHARSTATE_IDLE;
@@ -8431,7 +8431,12 @@ void Player_WindupDefaultTrick(Player *p)
         u16 character = p->character;
         p->variant++;
 
+        if (dir == TRICK_DIR_UP) {
         p->qSpeedAirY = sTrickAccel[dir][character][1];
+        }
+        else if (dir == TRICK_DIR_FORWARD) {
+            p->qSpeedAirX = sTrickAccel[dir][character][0];
+        }
 
         if (p->moveState & MOVESTATE_FACING_LEFT)
             p->qSpeedAirX = -p->qSpeedAirX;
@@ -9918,7 +9923,7 @@ void Player_ApplyBoostPhysics(Player *p)
         p->topSpeed = Q(6.0);
         p->maxSpeed = Q(15.0);
     } else {
-        p->topSpeed = Q(8.0);
+        p->topSpeed = Q(7.0);
         p->maxSpeed = Q(11.0);
     }
 

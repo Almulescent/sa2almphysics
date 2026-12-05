@@ -8443,7 +8443,7 @@ void Player_WindupDefaultTrick(Player *p)
             p->qSpeedAirY = sTrickAccel[dir][character][1];
         }
         else if (dir == TRICK_DIR_DOWN) {
-            p->qSpeedAirY = sTrickAccel[dir][character][0];
+            p->qSpeedAirY = sTrickAccel[dir][character][1];
         }
 
         if (p->moveState & MOVESTATE_FACING_LEFT)
